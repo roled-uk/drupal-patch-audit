@@ -1,0 +1,5 @@
+{
+  "packages-dev": [
+    {"name": "drupal/example_widget", "version": "2.0.0", "time": "2025-06-01T00:00:00Z"}
+  ]
+}

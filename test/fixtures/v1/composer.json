@@ -1,0 +1,10 @@
+{
+  "extra": {
+    "patches": {
+      "drupal/example_widget": {
+        "Fix widget #3123456": "https://www.drupal.org/files/issues/widget-3123456-12.patch",
+        "Local adjustment": "patches/widget.patch"
+      }
+    }
+  }
+}

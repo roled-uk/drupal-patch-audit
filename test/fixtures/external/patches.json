@@ -1,0 +1,5 @@
+{
+  "patches": {
+    "drupal/example_panel": [{"description": "Default file", "url": "patches/default.patch"}]
+  }
+}

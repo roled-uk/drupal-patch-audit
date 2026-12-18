@@ -1,0 +1,10 @@
+{
+  "extra": {
+    "patches": {
+      "drupal/example_widget": [
+        {"description": "Issue 3123456", "url": "https://example.com/widget.patch", "extra": {"depth": 1}}
+      ],
+      "drupal/example_panel": ["https://example.com/panel.patch", "patches/panel.patch"]
+    }
+  }
+}

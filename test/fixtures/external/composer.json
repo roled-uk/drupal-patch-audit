@@ -1,0 +1,6 @@
+{
+  "extra": {
+    "patches": {"drupal/example_widget": {"Inline": "patches/inline.patch"}},
+    "patches-file": "custom-patches.json"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "extra": {
+    "patches": {
+      "drupal/example_widget": [
+        {"description": "Open | widget #3123458", "url": "https://example.com/open.patch"},
+        {"description": "Fixed widget #3123456", "url": "https://example.com/fixed.patch"},
+        {"description": "Closed widget #3123457", "url": "https://example.com/closed.patch"},
+        {"description": "Unknown widget #3123459", "url": "https://example.com/unknown.patch"},
+        {"description": "Local widget", "url": "patches/local.patch"}
+      ]
+    }
+  }
+}

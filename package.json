@@ -1,0 +1,18 @@
+{
+  "name": "drupal-patch-audit",
+  "version": "1.0.0",
+  "description": "Check Composer patches against their Drupal.org issues.",
+  "type": "module",
+  "license": "MIT",
+  "repository": "github:roled-uk/drupal-patch-audit",
+  "bin": {
+    "drupal-patch-audit": "bin/drupal-patch-audit.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "files": ["bin/", "src/", "LICENSE", "SECURITY.md"]
+}
